@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**aratrikapal2007/aratrikapal2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aratrika Pal
 
-Here are some ideas to get you started:
+### Computer Engineering Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Engineering student at Fr. C. Rodrigues Institute of Technology (FCRIT), interested in software development, problem-solving, and exploring emerging technologies.
+
+### About Me
+- Pursuing Computer Engineering at FCRIT
+- Interested in software development and problem-solving
+- Exploring AI/ML and UI/UX design
+- Actively participating in hackathons and collaborative projects
+- Always eager to learn and build new things
+
+### Technical Skills
+
+**Programming Languages:** Python, Java, C
+
+**Libraries:** NumPy, Pandas, Matplotlib
+
+**Tools & Technologies:** Git, GitHub, Figma
+
+### Projects
+
+- **Placement Preparation Tracker:** A Python-based project focused on placement preparation and progress tracking.
+- **Hack on Track:** A collaborative hackathon project. Our team secured 11th place among approximately 200 participating teams.
+- **WakeMeUp:** An ongoing location-based reminder application.
+
+### Connect With Me
+
+- GitHub: https://github.com/aratrikapal2007
+- LinkedIn: www.linkedin.com/in/aratrika-pal-2oo7
